@@ -1,0 +1,25 @@
+# Local config, history & login cookies (never commit!)
+config.json
+history.json
+bili_cookies.txt
+cookies.txt
+.douyin_logged_in.json
+
+# Logs
+*.log
+
+# Browser profiles & bundled binaries
+.edge_profile/
+.browser_profile/
+.douyin_profile/
+runtime/
+bin/
+
+# Python / virtualenv / temp files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.part
+*.part.meta.json
+*.zip
